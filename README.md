@@ -16,6 +16,7 @@ A structured coursework repository for foundational programming labs, guided pro
 | Lab | Project | Description | Path |
 | --- | --- | --- | --- |
 | Lab Exercise 3 | **Study Session Tracker in C++** | Nine-stage progressive C++ guided project covering `std::cout`/`std::cin`, namespaces (`::`), function prototypes, value vs. reference parameters (`int` vs. `int&`), and `struct` scope. | [`02_CPP_Programming/Study_Session_Tracker/`](02_CPP_Programming/Study_Session_Tracker/) |
+| Lab Exercise 4 (`GP04`) | **Study Session Tracker with Structs and Classes** | Progressive C++ guided project transitioning from `struct` with external functions to encapsulated `class` design, constructors, access control, validation, and member functions. | [`02_CPP_Programming/GP04_Study_Session_Tracker/`](02_CPP_Programming/GP04_Study_Session_Tracker/) |
 
 ## Getting Started
 
