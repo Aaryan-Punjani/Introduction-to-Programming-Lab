@@ -1,0 +1,12 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+
+# Editor / IDE settings
+.vscode/
+
+# Temporary Office lock files
+~$*.docx
